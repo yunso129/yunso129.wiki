@@ -41,6 +41,20 @@ shp 파일(LARD_ADM_SECT_SGG_11)의 좌표계(CRS)는 EPSG:5179 - KGD2002 / Unif
 
 3. Perform georeferencing
 
-(1) 네이버 이미지에서 ~을 다운로드한다.
+(1) 지오레퍼런서(지리참조자)를 실행하고 서울 관광지도(좌표가 없는 이미지)를 불러온다.
 
-(2) 
+<img width="1142" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/47f5ca77-d5f6-4834-b898-97962d82adc9">
+
+(2) 지도에 좌표를 입력하기 위해 지오레퍼런스 창의 이미지에서 쉽게 구분할 수 있는 지점을 GCP로 지정한다.
+
+<img width="749" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/e2185999-34f4-4cfb-993b-f04d8c9f7fc8">
+
+GCP에 대응되는 지점을 QGIS 캔버스에서 선택하고 확인을 누른다. 이 과정을 10회 수행한다.
+
+(3) 변환설정을 하고 GCP 값을 조정한다.
+
+<img width="934" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/859f1edf-dbec-405d-a286-480635d28650">
+
+(4) 지오레퍼런싱을 실행하면 지도 경계에 맞춰 이미지가 변환된 것을 확인할 수 있다.
+
+<img width="1076" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/1f4f8846-eccf-44bc-991b-f45805033653">
