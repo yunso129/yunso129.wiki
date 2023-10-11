@@ -5,7 +5,7 @@
 
 (2) QGIS에 shp 파일(LARD_ADM_SECT_SGG_11)과 OpenStreetMap을 불러온다.
 
-shp 파일(LARD_ADM_SECT_SGG_11)의 좌표계(CRS)는 EPSG:5179 - KGD2002 / Unified CS로 설정한다.
+행정구역시군구_경계_서울.shp의 좌표계(CRS)는 EPSG:5179 - KGD2002 / Unified CS로 설정한다.
 
 <img width="1055" alt="서울 crs" src="https://github.com/yunso129/yunso129/assets/143989471/e618b809-1602-4a4f-917d-803a3ced4e5e">
 
@@ -31,7 +31,7 @@ shp 파일(LARD_ADM_SECT_SGG_11)의 좌표계(CRS)는 EPSG:5179 - KGD2002 / Unif
 
 <img width="991" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/7e8af217-dc42-4503-937e-73eb955c40ad">
 
-(4) 행정구역시군구_경계_서울 테이블의 SGG_NM과 서울시 주요 공원현황 테이블의 지역이 공통된 필드이므로 JOIN한다. 
+(4) 행정구역시군구_경계_서울 테이블의 SGG_NM과 서울시 주요 공원현황 테이블의 지역이 공통된 필드이므로 조인한다. 
 
 <img width="718" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/920ea5eb-f5f7-4a5b-a87d-29ad49c3dcb5">
 
@@ -49,12 +49,16 @@ shp 파일(LARD_ADM_SECT_SGG_11)의 좌표계(CRS)는 EPSG:5179 - KGD2002 / Unif
 
 <img width="749" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/e2185999-34f4-4cfb-993b-f04d8c9f7fc8">
 
-GCP에 대응되는 지점을 QGIS 캔버스에서 선택하고 확인을 누른다. 이 과정을 10회 수행한다.
+GCP에 대응되는 지점을 QGIS 캔버스에서 선택하고 확인을 누른다. 이 과정을 12회 수행한다.
 
-(3) 변환설정을 하고 GCP 값을 조정한다.
+(3) 변환설정의 각 파라미터 값을 다음과 같이 설정한다.
 
 <img width="934" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/859f1edf-dbec-405d-a286-480635d28650">
 
-(4) 지오레퍼런싱을 실행하면 지도 경계에 맞춰 이미지가 변환된 것을 확인할 수 있다.
+(4) 잔여(픽셀) 값이 큰 GCP에 대한 체크박스를 해제하여 평균오차가 작게 나타나도록 조정한다.
 
-<img width="1076" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/1f4f8846-eccf-44bc-991b-f45805033653">
+<img width="1280" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/57cf1c45-ecd8-4476-bcd1-38ab95c05954">
+
+(5) 지오레퍼런싱을 실행하면 지도 경계에 맞춰 이미지가 변환된 것을 확인할 수 있다.
+
+<img width="1136" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/1e500731-41b9-403e-875a-051f6655b693">
