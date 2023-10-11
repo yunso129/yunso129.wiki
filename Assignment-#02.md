@@ -15,11 +15,12 @@ shp 파일의 좌표계는 EPSG:5179 - KGD2002 / Unified CS로 설정되어 있�
 
 2. Get a spreadsheet (csv or xls) for the area
 
-(1) 서울 열린데이터 광장에서 서울시 공공자전거 대여소 정보에 대한 csv 파일(공공자전거 대여소 정보(23.06월 기준).csv)을 다운로드한다.
+(1) 서울 열린데이터 광장에서 서울시 문화공간 정보에 대한 csv 파일(서울시 문화공간 정보.csv)을 다운로드한다.
 
-<img width="932" alt="서울시 공공자전거 대여소 정보 스프레드시트" src="https://github.com/yunso129/yunso129/assets/143989471/b9aef7f6-00fe-408b-ad6b-7c3765598409">
+<img width="833" alt="서울시 문화공간 정보 csv" src="https://github.com/yunso129/yunso129/assets/143989471/669e7452-9a42-4a9e-8822-1907aedfc55c">
 
-(2) QGIS에 csv 파일(공공자전거 대여소 정보(23.06월 기준).csv)을 불러온다.
+
+(2) QGIS에 csv 파일(서울시 문화공간 정보.csv)을 불러온다.
 
 (3)
 
