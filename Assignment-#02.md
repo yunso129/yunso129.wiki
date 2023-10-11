@@ -25,7 +25,7 @@ csv 파일(서울시 주요 공원현황)에는 연번, 공원명, 지역, 공�
 
 <img width="407" alt="서울시 주요 공원현황 불러온다" src="https://github.com/yunso129/yunso129/assets/143989471/84322c11-e61d-42bf-a56d-d8a0c092ec10">
 
-(3) shp 파일(LARD_ADM_SECT_SGG_11)의 속성 테이블과 csv 파일(서울시 주요 공원현황)의 속성 테이블을 열어 필드를 확인하고 공통적인 필드가 존재하는지 확인한다.
+(3) shp 파일(LARD_ADM_SECT_SGG_11)의 속성 테이블과 csv 파일(서울시 주요 공원현황)의 속성 테이블을 열어 필드를 확인하고 공통인 필드가 존재하는지 확인한다.
 
 <img width="991" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/7e8af217-dc42-4503-937e-73eb955c40ad">
 
@@ -33,10 +33,12 @@ csv 파일(서울시 주요 공원현황)에는 연번, 공원명, 지역, 공�
 
 <img width="718" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/920ea5eb-f5f7-4a5b-a87d-29ad49c3dcb5">
 
-(5) 조인 됐는지 확인
+(5) shp 파일(LARD_ADM_SECT_SGG_11)의 속성 테이블을 열어 JOIN이 됐는지 확인한다.
 
-
+<img width="1280" alt="image" src="https://github.com/yunso129/yunso129/assets/143989471/0b72653a-3756-48b2-abcd-e62339f9da7c">
 
 3. Perform georeferencing
 
-(1)
+(1) 네이버 이미지에서 ~을 다운로드한다.
+
+(2) 
